@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**Koriaryan/koriaryan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Aryan kumar
 
-Here are some ideas to get you started:
+### Student | Aspiring Programmer 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  About Me
+-  Currently learning C Programming
+-  Exploring Python and DSA
+-  Improving my problem-solving skills
+-  Building programming projects
+
+##  Skills
+- C Programming (Learning)
+- Python (Learning)
+- Problem Solving
+  
+##  My Goals
+- Learn C & Python Programming
+- Master Data Structures and Algorithms
+- Build real-world projects
+- Improve my coding skills
+
