@@ -14,6 +14,12 @@ Hi, I'm Aryan kumar
 - Python (Learning)
 - Problem Solving
   
+## My Projects and practice
+### C programming 
+My project and solved problem in C 
+https://github.com/Koriaryan/C-Programming
+
+  
 ##  My Goals
 - Learn C & Python Programming
 - Master Data Structures and Algorithms
